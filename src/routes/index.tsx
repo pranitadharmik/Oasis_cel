@@ -10,6 +10,7 @@ import stay from "@/assets/stay.jpg";
 import pool from "@/assets/pool.jpg";
 import sangeet from "@/assets/sangeet.jpg";
 import catering from "@/assets/catering.jpg";
+import one from "@/assets/1.jpeg";
 
 // Keep the WhatsApp number in ONE place
 // Country code + number, digits only
@@ -122,6 +123,7 @@ const gallery = [
   catering,
   stay,
   pool,
+  one,
 ];
 
 function WhatsAppIcon({ size = 22 }: { size?: number }) {
