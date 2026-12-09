@@ -11,6 +11,15 @@ import pool from "@/assets/pool.jpg";
 import sangeet from "@/assets/sangeet.jpg";
 import catering from "@/assets/catering.jpg";
 import one from "@/assets/1.jpeg";
+import two from "@/assets/2.jpeg";
+import three from "@/assets/3.jpeg";
+import four from "@/assets/4.jpeg";
+import five from "@/assets/5.jpeg";
+import six from "@/assets/6.jpeg";
+import seven from "@/assets/7.jpeg";
+import eight from "@/assets/8.jpeg";
+import nine from "@/assets/9.jpeg";
+import ten from "@/assets/10.jpeg";
 
 // Keep the WhatsApp number in ONE place
 // Country code + number, digits only
@@ -124,6 +133,15 @@ const gallery = [
   stay,
   pool,
   one,
+  two,
+  three,
+  four,
+  five,
+  six,
+  seven,
+  eight,
+  nine,
+  ten,
 ];
 
 function WhatsAppIcon({ size = 22 }: { size?: number }) {
